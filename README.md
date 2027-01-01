@@ -1,16 +1,25 @@
-## Hi there 👋
+Hey there! 👋 I'm Prajwali
 
-<!--
-**prajwaligowda6-bit/prajwaligowda6-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a second-year BTech student pursuing Artificial Intelligence and Machine Learning.
 
-Here are some ideas to get you started:
+I'm currently exploring the world of programming and technology, learning new things and trying to improve my skills one step at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 What I'm learning
+
+- Java and Data Structures & Algorithms
+- Python
+- Artificial Intelligence and Machine Learning
+- SQL and databases
+
+💻 What I'm working on
+
+- Practising coding problems on LeetCode.
+- Improving my programming fundamentals.
+- Exploring GitHub and learning how to build projects.
+- Taking part in hackathons and learning through experience.
+
+🎯 A little about my journey
+
+I'm still learning, experimenting and figuring things out. I believe the best way to learn programming is by practising, making mistakes and building things along the way.
+
+Thanks for stopping by my profile! 😊
